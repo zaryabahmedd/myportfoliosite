@@ -52,7 +52,7 @@ function Sidebar() {
   return <aside className={styles.sidebarRail} aria-label="Portfolio sidebar" data-transition-sidebar><div className={styles.sidebar}>
     <div className={`${styles.sidebarPanel} ${styles.sidebarIntro}`} data-transition-panel>
       <div className={styles.brandRow}>
-        <a href="#hero" aria-label="NESH home" className={styles.brand}><span data-transition-target="logo"><Vector icon={heroIcons.wordmark} /></span><sup data-transition-target-content>®</sup></a>
+        <a href="#hero" aria-label="ZARYAB home" className={styles.brand}><span data-transition-target="logo"><svg viewBox="-14 -14 1028 268" aria-hidden="true" fill="currentColor"><text x="0" y="224" fontSize="300" stroke="currentColor" strokeWidth="26" strokeLinejoin="round" fontWeight="400" style={{ fontFamily: "var(--hero-font-body), Arial, sans-serif", fontWeight: 400 }} textLength="1000" lengthAdjust="spacingAndGlyphs">{heroContent.wordmark}</text></svg></span><sup data-transition-target-content>®</sup></a>
         <div className={styles.socials}>
           <a href="https://x.com/NenadPopadicc" target="_blank" rel="noopener noreferrer" aria-label="X"><span aria-hidden="true">X</span></a>
           <a href="https://www.linkedin.com/in/nenad-popadic-3a8649197/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><span aria-hidden="true">in</span></a>
@@ -63,7 +63,7 @@ function Sidebar() {
     <div className={`${styles.sidebarPanel} ${styles.sidebarStats}`} data-transition-panel>
       <div><Vector icon={heroIcons.webflow} transitionTarget="projects-icon" /><p data-transition-target="projects-text">{heroContent.projects}<br />Projects</p></div>
       <span className={styles.statSeparator} />
-      <div><Vector icon={heroIcons.experience} transitionTarget="experience-icon" /><p data-transition-target="experience-text">Years of<br />experience</p></div>
+      <div><span className="experienceNum" data-transition-target="experience-icon">{heroContent.experience}</span><p data-transition-target="experience-text">Years of<br />experience</p></div>
     </div>
     <nav className={`${styles.sidebarPanel} ${styles.sidebarNavigation}`} aria-label="Section navigation" data-transition-panel>
       {heroContent.navigation.map((link, index) => <a key={link.label} href={link.href} aria-current={link.href === "#about" ? "location" : undefined}><span className={styles.navIcon} data-transition-target-content><Vector icon={navigationIcons[index]} /></span><span data-transition-target={`nav-${index}`}>{link.label}</span></a>)}

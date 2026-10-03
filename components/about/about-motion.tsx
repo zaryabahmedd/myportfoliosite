@@ -17,7 +17,15 @@ export function AboutMotion({ children, className }: { children: ReactNode; clas
     let inView = false;
     const updateProgress = () => {
       frame = 0;
-      if (!timeline || !inView || motionPreference.matches || !desktop.matches) return;
+      if (!timeline || !inView || motionPreference.matches) return;
+      if (!desktop.matches) {
+        // Mobile rail: the black line grows down the page as the journey scrolls past.
+        const journey = timeline.parentElement;
+        if (!journey) return;
+        const { top, height } = journey.getBoundingClientRect();
+        journey.style.setProperty("--line-progress", String(Math.max(0, Math.min(1, (innerHeight * .75 - top) / height))));
+        return;
+      }
       const bounds = timeline.getBoundingClientRect();
       const progress = Math.max(0, Math.min(1, (innerHeight * .9 - bounds.top) / (bounds.height + innerHeight * .1)));
       // Match the reference's seven unequal scroll segments.

@@ -128,8 +128,12 @@
   .cardBody p { font-size: clamp(.9rem, 1.8vw, 1.1rem); }
 }
 @media (max-width: 760px) {
-  .cards { grid-template-columns: 1fr; }
-  .card { min-height: 30rem; }
+  /* Scroll stack: each card sticks below the last and the next one slides over it. */
+  .cards { display: flex; flex-direction: column; gap: 1.25rem; }
+  .card { min-height: 30rem; position: sticky; top: 5rem; }
+  .card:nth-child(2) { top: 6.25rem; }
+  .card:nth-child(3) { top: 7.5rem; }
+  .cardSurface { background: #e6e3d6; box-shadow: 0 -8px 24px rgba(0,0,0,.08); }
   .cardBody { padding-top: 5rem; }
   .cardBody h3 { max-width: 13ch; font-size: clamp(2.7rem, 8vw, 4.5rem); }
   .cardBody p { min-height: 0; max-width: 32rem; font-size: 1.05rem; }

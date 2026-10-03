@@ -146,7 +146,7 @@ export function TestimonialsCarousel({ items }: { items: readonly Testimonial[] 
           </div>
           <div className={styles.person}>
             <Image src={item.image} alt="" width={60} height={60} sizes="60px" className={styles.personImage} />
-            <div><strong>{item.name}</strong><span>{item.role}</span>{"href" in item ? <a href={item.href} target="_blank" rel="noopener noreferrer">{item.company}</a> : <span>{item.company}</span>}</div>
+            <div><strong>{item.name}</strong><span>{item.role}</span><span>{item.company}</span></div>
           </div>
         </article>)}
       </div>

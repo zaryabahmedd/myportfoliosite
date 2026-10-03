@@ -69,7 +69,7 @@
 .maskSection { position: relative; min-height: 100svh; }
 .maskStage { display: flex; align-items: center; justify-content: flex-start; height: 100svh; padding-left: 21vw; background: radial-gradient(ellipse 43% 44% at 62% 53%, #aba39475, transparent 90%); }
 .maskSvg { display: block; width: 78vw; height: auto; overflow: visible; }
-.maskSvgWord { font-family: var(--hero-font-display), Arial, sans-serif; font-size: 390px; font-weight: 700; letter-spacing: -29px; }
+.maskSvgWord { font-family: var(--hero-font-body), Arial, sans-serif; font-size: 390px; font-weight: 400; letter-spacing: -29px; }
 .maskSvgRegistered { font-family: Arial, sans-serif; font-size: 58px; font-weight: 700; }
 .maskPictures { opacity: 0; transition: opacity .22s ease; }
 .maskSvg[data-hovered="true"] .maskPictures { opacity: 1; }

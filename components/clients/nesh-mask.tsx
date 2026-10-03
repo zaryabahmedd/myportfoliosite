@@ -60,14 +60,14 @@ export function NeshMask() {
     lastSpawnScreen.current = null;
   };
 
-  return <div className={styles.maskSection} aria-label="NESH visual showcase">
+  return <div className={styles.maskSection} aria-label="ZARYAB visual showcase">
     <div className={styles.maskStage}>
-      <svg className={styles.maskSvg} ref={svgRef} viewBox="0 0 1120 360" role="img" aria-label="NESH" data-hovered="false" onPointerEnter={enter} onPointerMove={move} onPointerLeave={leave}>
+      <svg className={styles.maskSvg} ref={svgRef} viewBox="0 0 1120 360" role="img" aria-label="ZARYAB" data-hovered="false" onPointerEnter={enter} onPointerMove={move} onPointerLeave={leave}>
         <defs>
-          <clipPath id={clipId} clipPathUnits="userSpaceOnUse"><text className={styles.maskSvgWord} x="-25" y="315">NESH</text></clipPath>
+          <clipPath id={clipId} clipPathUnits="userSpaceOnUse"><text className={styles.maskSvgWord} x="0" y="315" textLength="1030" stroke="#ffff23" strokeWidth="26" strokeLinejoin="round" lengthAdjust="spacingAndGlyphs">ZARYAB</text></clipPath>
         </defs>
         <rect width="1120" height="360" fill="transparent" pointerEvents="all" />
-        <text className={styles.maskSvgWord} x="-25" y="315" fill="#ffff23">NESH</text>
+        <text className={styles.maskSvgWord} x="0" y="315" textLength="1030" stroke="#ffff23" strokeWidth="26" strokeLinejoin="round" lengthAdjust="spacingAndGlyphs" fill="#ffff23">ZARYAB</text>
         <g className={styles.maskPictures} clipPath={`url(#${clipId})`}>
           {cards.map(card => <g key={card.id} data-mask-card={card.id} transform={`translate(${card.x} ${card.y}) rotate(${card.rotation})`}>
             <image className={styles.maskPicture} href={card.image} x={-cardWidth / 2} y={-cardHeight / 2} width={cardWidth} height={cardHeight} preserveAspectRatio="xMidYMid slice" />

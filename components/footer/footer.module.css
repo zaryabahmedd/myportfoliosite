@@ -19,9 +19,9 @@
 .top { position: relative; z-index: 4; display: flex; flex: none; justify-content: space-between; gap: 4rem; min-height: clamp(22rem, 39vh, 32rem); }
 .intro { max-width: clamp(21rem, 30vw, 34rem); }
 .eyebrow, .navLabel { color: #ffff23; font-family: var(--about-font-label), Arial, sans-serif; font-size: clamp(.75rem, .85vw, .95rem); letter-spacing: .14em; text-transform: uppercase; }
-.intro h2 { margin-top: clamp(1.3rem, 2.2vw, 2.5rem); font-family: var(--hero-font-display), Arial, sans-serif; font-size: clamp(3.4rem, 5vw, 6.8rem); font-weight: 700; line-height: .92; letter-spacing: -.055em; }
+.intro h2 { margin-top: clamp(1.3rem, 2.2vw, 2.5rem); font-family: var(--hero-font-body), Arial, sans-serif; font-size: clamp(3.4rem, 5vw, 6.8rem); font-weight: 400; -webkit-text-stroke: .06em currentColor; paint-order: stroke fill; line-height: .92; letter-spacing: -.02em; white-space: nowrap; }
 .period { color: #ffff23; }
-.intro p { max-width: 29rem; margin-top: clamp(1.4rem, 2.2vw, 2.4rem); color: #d8d6cd; font-size: clamp(1rem, 1.15vw, 1.35rem); line-height: 1.45; }
+.intro p { text-align: justify; max-width: 29rem; margin-top: clamp(1.4rem, 2.2vw, 2.4rem); color: #d8d6cd; font-size: clamp(1rem, 1.15vw, 1.35rem); line-height: 1.45; }
 .callLink { display: inline-flex; align-items: center; justify-content: space-between; gap: 2.5rem; min-width: 13rem; margin-top: clamp(1.5rem, 2vw, 2.25rem); padding: .8rem 1rem; border-radius: .7rem; background: #ffff23; color: #11110f !important; font-family: var(--hero-font-display), Arial, sans-serif; font-size: clamp(1rem, 1.15vw, 1.25rem); font-weight: 700; transition: transform .3s ease, background-color .3s ease; }
 .callLink:hover { transform: translateY(-4px); background: #f2f0e7; }
 .callLink span { font-size: 1.25em; line-height: 1; }
@@ -59,7 +59,7 @@
   .footer { min-height: 100svh; padding: 3.25rem 5.33vw 0; }
   .top { display: block; min-height: auto; }
   .intro { max-width: 100%; }
-  .intro h2 { font-size: clamp(3.1rem, 12vw, 5.3rem); }
+  .intro h2 { font-size: clamp(3.1rem, 12vw, 5.3rem); white-space: normal; }
   .intro p { max-width: 29rem; font-size: 1.05rem; }
   .callLink { margin-top: 1.5rem; }
   .navigation { width: 100%; margin-top: 3rem; }
@@ -68,7 +68,7 @@
   .contactLink { margin-top: 1.5rem; }
   .stage { flex-basis: clamp(22rem, 95vw, 34rem); margin-top: 3rem; }
   .portrait { width: min(92vw, 34rem); }
-  .marquee { z-index: 3; }
+  .marquee { z-index: 1; }
   .marqueeItem a { font-size: clamp(2.5rem, 10vw, 4.5rem); }
   .marqueeStar { font-size: 1.75rem; }
 }

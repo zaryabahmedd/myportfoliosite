@@ -16,10 +16,12 @@ function Icon({ name, className, transitionSource }: { name: keyof typeof heroIc
 }
 
 function Wordmark({ className }: { className?: string }) {
-  // The reference wordmark uses custom letterforms; other names use editable text.
-  return content.wordmark === "NESH"
-    ? <Icon name="wordmark" className={className} />
-    : <span className={className} aria-hidden="true">{content.wordmark}</span>;
+  // textLength stretches the word to the full width so it scales with the viewport.
+  return (
+    <svg viewBox="-14 -14 1028 268" className={className} aria-hidden="true" focusable="false" fill="currentColor">
+      <text x="0" y="224" fontSize="300" stroke="currentColor" strokeWidth="26" strokeLinejoin="round" fontWeight="400" style={{ fontFamily: "var(--hero-font-body), Arial, sans-serif", fontWeight: 400 }} textLength="1000" lengthAdjust="spacingAndGlyphs">{content.wordmark}</text>
+    </svg>
+  );
 }
 
 function NavigationLinks({ start, end }: { start: number; end: number }) {
@@ -33,8 +35,8 @@ function NavigationLinks({ start, end }: { start: number; end: number }) {
 
 export function Hero() {
   const sharedImageProps = { alt: content.portrait.alt, sizes: "100vw", loading: "eager" as const, fetchPriority: "high" as const };
-  const { props: desktopImage } = getImageProps({ ...sharedImageProps, src: content.portrait.desktop, width: 1670, height: 1916 });
-  const { props: mobileImage } = getImageProps({ ...sharedImageProps, src: content.portrait.mobile, width: 750, height: 1520 });
+  const { props: desktopImage } = getImageProps({ ...sharedImageProps, src: content.portrait.desktop, width: 1536, height: 1595 });
+  const { props: mobileImage } = getImageProps({ ...sharedImageProps, src: content.portrait.mobile, width: 1536, height: 1595 });
   return (
     <section id="hero" aria-labelledby="hero-heading" className={`${styles.hero} ${displayFont.variable} ${bodyFont.variable}`}>
       <a className={styles.skipLink} href="#hero-heading">Skip to content</a>
@@ -54,7 +56,7 @@ export function Hero() {
 
       <div className={styles.portrait} data-transition-role="portrait">
         <picture>
-          <source media="(max-width: 767px)" srcSet={mobileImage.srcSet} sizes={mobileImage.sizes} width={750} height={1520} />
+          <source media="(max-width: 767px)" srcSet={mobileImage.srcSet} sizes={mobileImage.sizes} width={1536} height={1595} />
           {/* Next.js art direction: one optimized image request for the active viewport. */}
           <img {...desktopImage} alt={content.portrait.alt} className={styles.portraitImage} />
         </picture>
@@ -75,7 +77,7 @@ export function Hero() {
         <p data-transition-source="projects-text"><span>{content.projects}</span><span>Projects</span></p>
       </div>
       <div className={`${styles.card} ${styles.experience}`} data-transition-role="stat-card">
-        {content.experience === "7+" ? <><Icon name="experience" className={styles.experienceIcon} transitionSource="experience-icon" /><span className={styles.srOnly}>7+</span></> : <span className={styles.experienceNumber} data-transition-source="experience-icon">{content.experience}</span>}
+        <span className={styles.experienceNumber} data-transition-source="experience-icon">{content.experience}</span>
         <p data-transition-source="experience-text"><span>Years of</span><span>experience</span></p>
       </div>
       <ul className={`${styles.card} ${styles.traits}`} aria-label="Qualities" data-transition-role="peripheral">

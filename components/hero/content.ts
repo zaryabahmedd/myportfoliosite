@@ -1,19 +1,19 @@
 // Reference/demo content. Replace the copy, portrait, stats, and destination URLs
 // here when personalizing this hero for Sohaib. No layout changes are necessary.
 export const heroContent = {
-  wordmark: "NESH",
-  heading: ["Webflow,", "Applied", "Differently."],
-  introduction: ["The Webflow Expert.", "That’s Nenad."],
-  description: "Working closely with your team to deliver Webflow builds that merge creativity, technical excellence, and long-term value.",
+  wordmark: "ZARYAB",
+  heading: ["Hi! I'm a", "SEO Specialist"],
+  introduction: ["Rank on", "SERP of Google"],
+  description: "I work closely with your team on keyword strategy, technical SEO, and content that lifts organic traffic, rankings, and long-term revenue.",
   portrait: {
-    desktop: "/images/hero-portrait.avif",
-    mobile: "/images/hero-portrait-mobile.avif",
-    alt: "Nenad Popadic",
+    desktop: "/images/hero-portrait.png",
+    mobile: "/images/hero-portrait.png",
+    alt: "Zaryab Ahmed",
   },
   projects: "80+",
-  experience: "7+",
-  traits: ["Creative", "Reliable", "Strategist", "Builder", "Efficient"],
-  primaryAction: { label: "Book a Call", href: "https://cal.com/nenad-popadic/intro-call" },
+  experience: "4+",
+  traits: ["Keyword Strategy", "Organic Growth", "ROI Analytics", "Speed Audit", "SERP Ranking"],
+  primaryAction: { label: "Book a Call", href: "https://wa.me/923441443553?text=Hi%20Zaryab%2C%20I%27d%20like%20to%20book%20a%20call." },
   secondaryAction: { label: "About Me", href: "#about" },
   navigation: [
     { label: "Home", href: "#hero" },

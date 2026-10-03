@@ -5,21 +5,21 @@ export type Milestone = { year: number; title: string; description: string; hand
 export const aboutContent = {
   label: "Start small grow big",
   heading: ["About Me (&)", "My Journey"],
-  introduction: "Seven years ago I opened Webflow for the first time. What happened after that is easier to show than explain.",
-  email: "nenad@popadic.co",
+  introduction: "Seven years ago I started learning skills online for the first time. What happened after that is easier to show than explain.",
+  email: "zaryab@devnex.co",
 };
 
 export const milestones: Milestone[] = [
   {
     "year": 2019,
     "title": "Starting out with my brother",
-    "description": "My brother Stefan showed me Webflow. I bothered him with questions for three months straight. He probably regrets it.",
-    "handle": "@stefan",
-    "time": "7years ago",
+    "description": "My brother Khayam showed me his friend earning money online by building online stores. I went to learn from him and bothered him with questions for three months straight.",
+    "handle": "@Zaryab",
+    "time": "7 years ago",
     "images": [
       {
-        "src": "/images/about/6938003f0416538c089a67eb.avif",
-        "alt": "My brother Stefan"
+        "src": "/images/hero-portrait.png",
+        "alt": "Zaryab Ahmed"
       },
       {
         "src": "/images/about/6938003e6bd18390b3bef67c.avif",
@@ -33,7 +33,7 @@ export const milestones: Milestone[] = [
       },
       {
         "src": "/images/about/6945df25b4ed7feceb529a70.avif",
-        "alt": "My Brother Stefan"
+        "alt": ""
       }
     ],
     "detailTitle": [
@@ -41,7 +41,7 @@ export const milestones: Milestone[] = [
     ],
     "story": [
       {
-        "text": "My brother Stefan, a UX designer, opened Webflow and created something right in front of me. I had no idea what I was doing but I couldn't close the laptop. No master plan, no career goal. Just a guy who found something and couldn't let go. Three months of late nights and annoying my brother with questions later, I knew this was it."
+        "text": "My brother Khayam introduced me to a friend who was earning money online by building e-commerce stores. I had no plan and no career goal, just curiosity. I went to him to learn, and for three months straight I bothered him with question after question. Somewhere in those late nights I realised this was what I wanted to do."
       }
     ],
     "anchor": {
@@ -52,10 +52,10 @@ export const milestones: Milestone[] = [
   },
   {
     "year": 2020,
-    "title": "First freelance steps",
-    "description": "First real client. First real panic. Working for yourself and working for someone else are completely different.",
-    "handle": "@webflow",
-    "time": "6years ago",
+    "title": "First Job After Learning",
+    "description": "I got the job through a reference as a Shopify developer and worked there for about a year.",
+    "handle": "@shopify developer",
+    "time": "6 years ago",
     "images": [
       {
         "src": "/images/about/6938003e6bd18390b3bef67c.avif",
@@ -77,11 +77,11 @@ export const milestones: Milestone[] = [
       }
     ],
     "detailTitle": [
-      "First freelance steps"
+      "First Job After Learning"
     ],
     "story": [
       {
-        "text": "Practicing on my own was comfortable. Then someone trusted me with their project and suddenly every pixel mattered in a way it didn't before. That first year of client work taught me more than six months of practice ever did. Not because the projects were complex but because someone was counting on me to get it right."
+        "text": "A reference landed me my first real job as a Shopify developer. Practicing on my own was comfortable, but building stores for real businesses was different: every product page, theme tweak, and checkout detail mattered. That year taught me how online stores actually make money, and why a beautiful store means nothing if nobody can find it."
       }
     ],
     "anchor": {
@@ -92,36 +92,28 @@ export const milestones: Milestone[] = [
   },
   {
     "year": 2021,
-    "title": "Beyond what I knew",
-    "description": "A biotech project that made me think this isn't possible in Webflow. Turns out it was.",
-    "handle": "@fiftyseven",
-    "time": "5years ago",
+    "title": "WordPress and SEO in parallel",
+    "description": "I learned WordPress and SEO side by side, WordPress from my tuition teacher and SEO through iSkills.",
+    "handle": "@wordpress & seo",
+    "time": "5 years ago",
     "images": [
       {
         "src": "/images/about/69399f936be7964da2364ec5.avif",
-        "alt": "FiftySeven Agency"
+        "alt": ""
       }
     ],
     "detailImages": [
       {
         "src": "/images/about/6945df057bcc609a31ad9653.avif",
-        "alt": "FiftySeven Agency"
+        "alt": ""
       }
     ],
     "detailTitle": [
-      "Beyond what ",
-      "I knew"
+      "WordPress and SEO in parallel"
     ],
     "story": [
       {
-        "text": "When "
-      },
-      {
-        "text": "FIFTYSEVEN",
-        "href": "https://www.fiftyseven.co/"
-      },
-      {
-        "text": " sent me the brief for Roswell Biotech, my first thought was honestly this can't be done in Webflow. The design demanded pixel-perfect execution, the functionality was complex, and I had to teach myself JavaScript mid-project to make it work. Scariest project I ever took on. Also the one that changed how I approach everything after it."
+        "text": "I started learning two skills at once. My tuition teacher had just landed a WordPress job, so I learned WordPress from him. At the same time I studied SEO through iSkills. Building sites and learning how they rank turned out to be the perfect combination: I could finally make websites that people actually found on Google."
       }
     ],
     "anchor": {
@@ -132,10 +124,10 @@ export const milestones: Milestone[] = [
   },
   {
     "year": 2022,
-    "title": "Leveling up",
-    "description": "The year animations and CMS stopped being extras and started shaping how every project feels.",
-    "handle": "@gsap",
-    "time": "4years ago",
+    "title": "Top Rated on Fiverr",
+    "description": "Freelancing on Fiverr, offering WordPress services, and growing into a Top Rated Seller.",
+    "handle": "@fiverr",
+    "time": "4 years ago",
     "images": [
       {
         "src": "/images/about/69399f93c84f50980dd014b3.avif",
@@ -157,11 +149,11 @@ export const milestones: Milestone[] = [
       }
     ],
     "detailTitle": [
-      "Leveling up"
+      "Top Rated on Fiverr"
     ],
     "story": [
       {
-        "text": "GSAP went from something I used occasionally to something that shaped every project. Animations weren't decoration anymore, they were part of how a site communicates. On the CMS side I kept finding cleaner and smarter ways to structure content, setups that made managing a site effortless for clients. Everything I worked on this year started feeling more intentional."
+        "text": "I took my WordPress skills to Fiverr and started freelancing. Order by order, with clients from around the world, I built a track record of on-time delivery and happy buyers, and earned the Top Rated Seller badge. It taught me how to communicate with clients, manage deadlines, and deliver work people come back for."
       }
     ],
     "anchor": {
@@ -172,10 +164,10 @@ export const milestones: Milestone[] = [
   },
   {
     "year": 2023,
-    "title": "From trust to referrals",
-    "description": "No pitch. No portfolio review. Just clients telling people 'work with Nenad.' That hit different.",
-    "handle": "@clients",
-    "time": "3years ago",
+    "title": "My first SEO job",
+    "description": "Joined my friend's company Devnex as an intermediate-level SEO Analyst.",
+    "handle": "@devnex",
+    "time": "3 years ago",
     "images": [
       {
         "src": "/images/about/69399f9348881bb03b006451.avif",
@@ -197,11 +189,11 @@ export const milestones: Milestone[] = [
       }
     ],
     "detailTitle": [
-      "From trust to referrals"
+      "My first SEO job"
     ],
     "story": [
       {
-        "text": "Clients I'd worked with came back with new projects. Some recommended me to people I'd never met. No interview, no portfolio walkthrough, just 'work with Nenad, he delivers.' That kind of trust isn't something you can put in a case study. But it's the thing I'm most proud of."
+        "text": "SEO became my full-time focus when I joined my friend at his company, Devnex, as an intermediate-level SEO Analyst. Keyword research, technical audits, on-page optimisation, and reporting became my daily work. Working on real client campaigns showed me how rankings turn into traffic, leads, and revenue."
       }
     ],
     "anchor": {
@@ -212,37 +204,36 @@ export const milestones: Milestone[] = [
   },
   {
     "year": 2024,
-    "title": "A life-changing year",
-    "description": "I got married. My daughter Djina was born. Suddenly everything I do has a deeper reason behind it.",
-    "handle": "@family",
-    "time": "2years ago",
+    "title": "SEO freelancing on Upwork",
+    "description": "Took my SEO expertise to Upwork and worked with clients on rankings and organic growth.",
+    "handle": "@upwork",
+    "time": "2 years ago",
     "images": [
       {
-        "src": "/images/about/69399f936be7964da2364eca.avif",
+        "src": "/images/about/69399f93c84f50980dd014b3.avif",
         "alt": ""
       },
       {
-        "src": "/images/about/69399f939dc793550f75d931.avif",
-        "alt": "Daughter Djina"
+        "src": "/images/about/69399f933cc29e0ef38aa1b4.avif",
+        "alt": ""
       }
     ],
     "detailImages": [
       {
-        "src": "/images/about/6945df057a20901ce46dcb36.svg",
+        "src": "/images/about/6945df0596a543d59e90401b.svg",
         "alt": ""
       },
       {
-        "src": "/images/about/694678ece28003b18bbca37b.avif",
-        "alt": "Smiling baby girl with blue eyes wearing a pink bow headband and a white outfit."
+        "src": "/images/about/6945df06fafef34d89b8c2f0.svg",
+        "alt": ""
       }
     ],
     "detailTitle": [
-      "A life - ",
-      "changing year"
+      "SEO freelancing on Upwork"
     ],
     "story": [
       {
-        "text": "Before this year I thought I understood what motivation meant. I had no idea. Nothing makes you sharper at work than knowing exactly who you're coming home to. Djina changed how I see everything, not just life, but how I show up for every single thing I do."
+        "text": "With hands-on agency experience behind me, I started freelancing on Upwork as an SEO specialist. I helped clients with keyword strategy, technical SEO, content optimisation, and link building, always focused on results they could measure: higher rankings, more organic traffic, and better ROI."
       }
     ],
     "anchor": {
@@ -252,21 +243,21 @@ export const milestones: Milestone[] = [
     }
   },
   {
-    "year": 2026,
+    "year": 2025,
     "title": "The journey continues",
-    "description": "Seven years in. Still obsessed. Now figuring out how AI fits into what I do.",
-    "handle": "@nenad",
-    "time": "2hours ago",
+    "description": "Working on multiple projects of my own, running 20+ websites, and growing on LinkedIn.",
+    "handle": "@Zaryab",
+    "time": "1 year ago",
     "images": [
       {
-        "src": "/images/about/69399f93fddfcaeaadcfa3d1.avif",
-        "alt": ""
+        "src": "/images/hero-portrait.png",
+        "alt": "Zaryab Ahmed"
       }
     ],
     "detailImages": [
       {
-        "src": "/images/about/693fbb7c6a81b0964539f3bc.avif",
-        "alt": "Me | Nenad Popadic"
+        "src": "/images/hero-portrait.png",
+        "alt": "Zaryab Ahmed"
       }
     ],
     "detailTitle": [
@@ -274,7 +265,7 @@ export const milestones: Milestone[] = [
     ],
     "story": [
       {
-        "text": "The industry doesn't stand still and neither do I. After seven years of working, learning, and evolving, AI has opened up a whole new layer of what's possible. Same obsession, new tools. The best work is still ahead."
+        "text": "Today I work on multiple projects of my own and own more than 20 websites, each one a live testing ground for SEO strategies before I use them for clients. I'm also growing my presence on LinkedIn to share what I've learned. Same curiosity as day one, bigger goals. The best work is still ahead."
       }
     ],
     "anchor": {

@@ -14,7 +14,7 @@ export function Footer() {
       <div className={styles.intro}>
         <span className={styles.eyebrow}>Let’s make something great</span>
         <h2>{name}<span className={styles.period}>.</span></h2>
-        <p>Thoughtful Webflow development, built around your vision and made to last. Have a project in mind? Let’s talk.</p>
+        <p>Thoughtful SEO, built around your goals and made to last. From keyword research and technical audits to content that ranks, I help brands grow organic traffic they can measure. Whether your site runs on WordPress, Shopify, or custom code, let’s get you onto page one. Have a project in mind? Let’s talk.</p>
         <a className={styles.callLink} href={heroContent.primaryAction.href} target="_blank" rel="noopener noreferrer">{heroContent.primaryAction.label}<span aria-hidden="true">↗</span></a>
       </div>
       <nav className={styles.navigation} aria-label="Footer navigation">

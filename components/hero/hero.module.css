@@ -33,7 +33,7 @@
 .hero a:focus-visible, .hero summary:focus-visible { outline: 3px solid #000; outline-offset: 5px; }
 .hero svg { display: block; width: 100%; height: auto; }
 .wordmarkWrap { position: absolute; inset: var(--hero-gutter) 2.13vw auto var(--hero-gutter); color: var(--hero-accent); z-index: 0; }
-.wordmark { width: 100%; font-family: var(--hero-font-display); font-size: 22vw; font-weight: 700; line-height: 1; }
+.wordmark { width: 100%; font-family: var(--hero-font-body); font-size: 22vw; font-weight: 400; line-height: 1; }
 .wordmark path { transform-box: fill-box; transform-origin: center bottom; }
 
 .navigation { position: absolute; z-index: 1; top: calc(27.6vw + 1.67vw); left: var(--hero-gutter); right: var(--hero-gutter); display: flex; justify-content: space-between; font-family: var(--hero-font-display), Arial, sans-serif; font-weight: 500; line-height: 1; text-transform: uppercase; }
@@ -46,8 +46,8 @@
 .portrait { position: absolute; z-index: 2; inset: 0; pointer-events: none; transform-origin: center bottom; }
 .portraitImage { position: absolute; bottom: -2.75%; left: .2%; width: 100%; height: 100%; object-fit: contain; object-position: center bottom; }
 .content { position: absolute; z-index: 4; bottom: var(--hero-bottom); left: 50.3%; transform: translateX(-50%); width: max-content; }
-.heading { color: var(--hero-white); font-family: var(--hero-font-display), Arial, sans-serif; font-size: var(--hero-heading-size); font-weight: 700; line-height: 1.03; letter-spacing: 0; }
-.heading > span { display: block; transform-origin: center; }
+.heading { color: var(--hero-white); font-family: var(--hero-font-display), Arial, sans-serif; font-size: var(--hero-heading-size); font-weight: 700; line-height: 1.03; letter-spacing: 0; text-align: center; }
+.heading > span { display: block; white-space: nowrap; transform-origin: center; }
 .actions { display: flex; justify-content: center; gap: .83vw; margin-top: 1.67vw; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 3.28vw; padding: .7vw 1.9vw; border-radius: .6vw; background: var(--hero-accent); font-family: var(--hero-font-display), Arial, sans-serif; font-weight: 500; white-space: nowrap; transition: background .25s, box-shadow .25s; }
 .button span { transition: transform .25s var(--hero-ease); }
@@ -139,9 +139,9 @@
     --hero-radius: 2.13vw;
     --hero-body-size: clamp(14px,4.53vw,34px);
     --hero-heading-size: clamp(36px,11.2vw,86px);
-    min-height: 253vw;
+    min-height: 306vw;
   }
-  .stage { min-height: 253vw; }
+  .stage { min-height: 306vw; }
   .mobileHeader { display: flex; align-items: center; gap: 2.13vw; position: absolute; z-index: 12; top: 5.13vw; left: var(--hero-gutter); right: var(--hero-gutter); font-family: var(--hero-font-display); font-weight: 500; }
   .mobileLogo { display: flex; align-items: center; width: 23.6vw; height: 10.5vw; padding: 3.3vw; border-radius: 2.13vw; background: var(--hero-accent); }
   .mobileLogo svg { width: 14.5vw; }
@@ -153,26 +153,27 @@
   .mobileMenu nav { position: absolute; top: calc(100% + 3vw); left: 0; right: 0; display: grid; padding: 4vw; border-radius: 3vw; background: #efecdf; box-shadow: 0 10px 30px #0002; opacity: 0; visibility: hidden; pointer-events: none; transform: translateY(-1rem) scale(.96); transform-origin: center top; transition: opacity .5s ease, transform .65s cubic-bezier(.16,1,.3,1), visibility 0s linear .65s; }
   .mobileMenu[data-open="true"] nav { opacity: 1; visibility: visible; pointer-events: auto; transform: translateY(0) scale(1); transition: opacity .55s ease, transform .65s cubic-bezier(.16,1,.3,1), visibility 0s; }
   .mobileMenu nav a { padding: 2vw 3vw; min-height: 44px; }
-  .wordmarkWrap { top: 20.8vw; right: var(--hero-gutter); }
+  .wordmarkWrap { top: 25vw; right: var(--hero-gutter); }
   .navigation { display: none; }
-  .portrait { top: 23.7vw; bottom: auto; height: calc(197.4vw + 1.23rem); }
+  .portrait { top: 37vw; bottom: auto; left: -17.5vw; right: auto; width: 125vw; height: 130vw; }
+  .portrait::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 42vw; backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); background: linear-gradient(to bottom, transparent 20%, var(--hero-bg) 98%); -webkit-mask-image: linear-gradient(to bottom, transparent, #000 70%); mask-image: linear-gradient(to bottom, transparent, #000 70%); }
   .portraitImage { left: 0; bottom: 0; width: 100%; height: 100%; object-fit: contain; object-position: center bottom; }
-  .content { top: 125.5vw; bottom: auto; left: 50%; }
+  .content { top: 138vw; bottom: auto; left: 50%; }
   .actions { display: none; }
   .card { padding: 4.16vw; font-size: 3.73vw; border: 1px solid #ffffff30; }
-  .projects { left: 4.27vw; top: 171vw; bottom: auto; gap: 2.13vw; }
+  .projects { left: 5.33vw; right: 5.33vw; top: 223vw; bottom: auto; gap: 2.13vw; justify-content: center; }
   .projects .webflowIcon { width: 14.93vw; }
   .projects p { min-width: 15vw; }
-  .experience { left: auto; right: 3.2vw; top: 89.7vw; bottom: auto; gap: 2.67vw; }
+  .experience { left: auto; right: 5.33vw; width: 34vw; height: 45vw; top: 174vw; bottom: auto; gap: 2.67vw; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding-inline: 2vw; }
   .experience .experienceIcon { width: 21.3vw; }
   .experienceNumber { font-size: 21.3vw; }
-  .traits { left: 5.87vw; right: auto; top: 73.3vw; bottom: auto; gap: 2.67vw; }
+  .traits { left: 5.33vw; right: 42.67vw; height: 45vw; top: 174vw; bottom: auto; gap: 2.67vw; display: flex; flex-direction: column; justify-content: center; padding-inline: 4vw; }
   .traits li { gap: 2.67vw; }
   .traits li svg { width: 3.73vw; max-height: 4.1vw; }
-  .introduction { top: 208.5vw; bottom: auto; left: var(--hero-gutter); width: calc(100% - 2 * var(--hero-gutter)); }
+  .introduction { top: 254vw; bottom: auto; left: var(--hero-gutter); width: calc(100% - 2 * var(--hero-gutter)); }
   .introduction > span { display: inline; }
   .introduction > span + span::before { content: " "; }
-  .description { top: 221vw; bottom: auto; left: var(--hero-gutter); right: var(--hero-gutter); width: auto; }
+  .description { top: 267vw; bottom: auto; left: var(--hero-gutter); right: var(--hero-gutter); width: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
